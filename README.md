@@ -2,7 +2,7 @@
 
 Автономная браузерная экономическая игра-прототип. Игрок управляет небольшим продуктовым магазином, принимает ежедневные решения о цене и запасах, затем расширяет бизнес до трёх точек.
 
-**Репозиторий:** [github.com/pipapaparapo2024/kiosk-to-retail-network-game](https://github.com/pipapaparapo2024/kiosk-to-retail-network-game)  
+**Репозиторий:** [github.com/pipapaparapo2024/kiosk-to-retail-network-game](https://github.com/pipapaparapo2024/kiosk-to-retail-network-game)<br />
 **Запуск:** скачайте проект и откройте `index.html` в современном браузере. Сборка, установка пакетов, сервер, аккаунт, API-ключ и платная подписка не нужны.
 
 ## Скриншоты
